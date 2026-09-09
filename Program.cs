@@ -26,7 +26,7 @@ namespace pis
             string date = parts[0];
             int cost = int.Parse(parts[1]);
 
-            
+//hjh
             Console.WriteLine("Владелец: " + owner);
             Console.WriteLine("Дата: " + date);
             Console.WriteLine("Стоимость: " + cost);
